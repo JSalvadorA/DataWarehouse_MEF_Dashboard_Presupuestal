@@ -1,0 +1,38 @@
+# Entorno virtual Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Cache R
+.RData
+.Rhistory
+
+# Archivos Excel pesados
+*.xlsx
+*.xls
+
+# Base de datos SQLite (pesada)
+*.db
+
+# CSV muy grande
+dashboard/data_shiny/fact_ejecucion_completo.csv
+
+# PDFs grandes
+*.PDF
+*.pdf
+
+# Directorios no necesarios del proyecto
+Almacen/
+AlmacenV2/
+AppShiny/
+CEIA_Analisis_de_datos/
+CausalAgent/
+DataIng/
+maps/
+scripts_obsoletos/
+logs_obsoletos/
+captura_datos_etl/

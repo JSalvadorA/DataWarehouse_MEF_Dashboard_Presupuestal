@@ -1,0 +1,13 @@
+id_tiempo,ano_eje,mes,trimestre,semestre,descripcion_mes
+1,2023,1,1,1,Enero
+2,2023,2,1,1,Febrero
+3,2023,3,1,1,Marzo
+4,2023,4,2,1,Abril
+5,2023,5,2,1,Mayo
+6,2023,6,2,1,Junio
+7,2023,7,3,2,Julio
+8,2023,8,3,2,Agosto
+9,2023,9,3,2,Septiembre
+10,2023,10,4,2,Octubre
+11,2023,11,4,2,Noviembre
+12,2023,12,4,2,Diciembre
